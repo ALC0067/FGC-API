@@ -1,0 +1,13 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  gamer_tag: MyString
+  game: MyString
+  main: MyString
+  region: MyString
+
+two:
+  gamer_tag: MyString
+  game: MyString
+  main: MyString
+  region: MyString

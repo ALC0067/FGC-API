@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  player: one
+  tournament_name: MyString
+  placement: 1
+  points: 1
+  event_date: 2026-04-06
+
+two:
+  player: two
+  tournament_name: MyString
+  placement: 1
+  points: 1
+  event_date: 2026-04-06
